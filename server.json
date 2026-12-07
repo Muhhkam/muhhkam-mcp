@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.muhhkam/accounting",
+  "title": "Muhhkam (مُحكَم)",
+  "description": "Cloud accounting with an Arabic interface: reports, documents and drafts from your AI assistant.",
+  "version": "1.0.0",
+  "websiteUrl": "https://muhhkam.com/en/mcp",
+  "repository": {
+    "url": "https://github.com/Muhhkam/muhhkam-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://app.muhhkam.com/api/mcp"
+    }
+  ]
+}
